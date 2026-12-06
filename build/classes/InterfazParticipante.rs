@@ -1,0 +1,4 @@
+principal.InterfazParticipante$1
+principal.InterfazParticipante$2
+principal.InterfazParticipante$3
+principal.InterfazParticipante
